@@ -1,6 +1,6 @@
 # C++ Hash Table Implementation
 
-A custom C++ Hash Table Implementation developed for the **CSE 310 Hash Function DIY Contest**.
+A custom C++ Hash Table Implementation developed for the ** Hash Function DIY Contest**.
 
 ## Overview
 This project involves a custom-built Hash Table designed from scratch using C++. The implementation resolves hash collisions using **Separate Chaining** (Linked Lists). It is created to evaluate the performance of custom hash functions by measuring slot populations, outputting item distributions, and calculating the standard deviation of element placement.
